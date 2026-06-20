@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# env / secrets — never commit
+.env
+.env.*
+*.pem
+*.key
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/

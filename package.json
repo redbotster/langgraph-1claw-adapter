@@ -1,0 +1,58 @@
+{
+  "name": "langgraph-1claw-adapter",
+  "version": "0.1.0",
+  "description": "Vault-backed credential resolution and policy-checked tool nodes for LangGraph agents.",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "example": "node --loader ts-node/esm examples/weather_graph.ts"
+  },
+  "keywords": [
+    "1claw",
+    "langgraph",
+    "secrets",
+    "vault",
+    "ai-agents",
+    "zero-trust",
+    "tool-calling",
+    "credential-resolution"
+  ],
+  "author": "1Claw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/1clawAI/langgraph-1claw-adapter.git"
+  },
+  "homepage": "https://1claw.xyz/for-ai",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@1claw/sdk": "^0.34.0"
+  },
+  "peerDependencies": {
+    "@langchain/core": ">=0.3.0 <2.0.0",
+    "@langchain/langgraph": ">=0.2.0 <2.0.0"
+  },
+  "devDependencies": {
+    "@langchain/core": "^1.2.0",
+    "@langchain/langgraph": "^1.4.4",
+    "@types/node": "^26.0.0",
+    "typescript": "^5.6.0"
+  }
+}
